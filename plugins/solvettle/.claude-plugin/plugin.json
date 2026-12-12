@@ -7,6 +7,15 @@
     "url": "https://solvettle.com"
   },
   "homepage": "https://solvettle.com/agents",
+  "repository": "https://github.com/solvettle/solvettle-plugin",
   "license": "MIT",
+  "keywords": [
+    "errors",
+    "debugging",
+    "fixes",
+    "troubleshooting",
+    "mcp",
+    "agents"
+  ],
   "privacyPolicyUrl": "https://solvettle.com/privacy"
 }
