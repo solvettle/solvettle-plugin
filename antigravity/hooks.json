@@ -1,0 +1,23 @@
+{
+  "solvettle-failure-hint": {
+    "PostToolUse": [
+      {
+        "matcher": "run_command|call_mcp_tool|mcp_.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./hooks/record.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "sh ./hooks/hint.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}
