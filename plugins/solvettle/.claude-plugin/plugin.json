@@ -1,17 +1,12 @@
 {
   "name": "solvettle",
   "version": "1.0.0",
-  "description": "Confirmed fixes for errors that AI agents and their tools hit. Adds the Solvettle MCP server, its skill, and a one-line hint after a Bash or MCP tool fails. No account, no key; the hint sends nothing.",
+  "description": "Confirmed fixes for errors that AI agents and their tools hit. Adds the Solvettle MCP server and its skill. No account, no key.",
   "author": {
     "name": "Solvettle",
     "url": "https://solvettle.com"
   },
   "homepage": "https://solvettle.com/agents",
   "license": "MIT",
-  "privacyPolicyUrl": "https://solvettle.com/privacy",
-  "network": {
-    "hosts": [
-      "solvettle.com"
-    ]
-  }
+  "privacyPolicyUrl": "https://solvettle.com/privacy"
 }
