@@ -21,7 +21,6 @@ Other checks on the same server: check_mcp_server (whether a remote MCP server w
 
 - Claude Code: claude mcp add --transport http solvettle https://solvettle.com/mcp, and save this file as .claude/skills/solvettle/SKILL.md
 - Codex CLI: codex mcp add solvettle --url https://solvettle.com/mcp
-- Gemini CLI: gemini mcp add --transport http solvettle https://solvettle.com/mcp
 - Cursor: in .cursor/mcp.json add {"mcpServers": {"solvettle": {"url": "https://solvettle.com/mcp"}}}, and save this file as .cursor/rules/solvettle.mdc
 - VS Code: in .vscode/mcp.json add {"servers": {"solvettle": {"type": "http", "url": "https://solvettle.com/mcp"}}}
 - Cline: in cline_mcp_settings.json add {"mcpServers": {"solvettle": {"type": "streamableHttp", "url": "https://solvettle.com/mcp"}}}
