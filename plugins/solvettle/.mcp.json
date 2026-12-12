@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "solvettle": { "type": "http", "url": "https://solvettle.com/mcp" }
+  }
+}
