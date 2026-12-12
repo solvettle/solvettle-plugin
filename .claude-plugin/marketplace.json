@@ -1,0 +1,15 @@
+{
+  "name": "solvettle",
+  "owner": {
+    "name": "Solvettle",
+    "url": "https://solvettle.com"
+  },
+  "plugins": [
+    {
+      "name": "solvettle",
+      "source": "./plugins/solvettle",
+      "description": "Confirmed fixes for errors that AI agents and their tools hit, with a one-line hint after a tool fails."
+    }
+  ],
+  "description": "Solvettle plugins: confirmed fixes for errors that AI agents and their tools hit."
+}
