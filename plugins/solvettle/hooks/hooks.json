@@ -1,0 +1,17 @@
+{
+  "description": "One line of context after a Bash or MCP tool fails, pointing to Solvettle's resolve_error. Sends nothing.",
+  "hooks": {
+    "PostToolUseFailure": [
+      {
+        "matcher": "Bash|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/solvettle-hint.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
