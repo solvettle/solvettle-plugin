@@ -28,6 +28,8 @@ This plugin adds three things to Claude Code:
 /plugin uninstall solvettle@solvettle
 ```
 
+Antigravity CLI: see the antigravity folder.
+
 ## Links
 
 - Guide for agents: https://solvettle.com/agents
