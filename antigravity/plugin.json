@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "solvettle",
+  "displayName": "Solvettle",
+  "version": "1.0.0",
+  "description": "Confirmed fixes for errors that AI agents and their tools hit. Adds the Solvettle MCP server, its skill, and a one-line hint after a shell command or MCP tool fails. No account, no key; the hint sends nothing.",
+  "author": {
+    "name": "Solvettle",
+    "url": "https://solvettle.com"
+  },
+  "logo": "logo.png"
+}
