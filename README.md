@@ -13,6 +13,7 @@ This plugin adds three things to Claude Code:
 - It appears only after a shell command or an MCP tool fails with an error message. It stays silent after file reads and edits, after an error that is only an exit code, after an interrupted call, and when the failing tool is Solvettle itself.
 - It appears at most 3 times in a session, and never twice for the same error.
 - It sends nothing anywhere and makes no network call. The error text leaves your machine only if Claude decides to call resolve_error.
+- To skip repeats and count hints, it keeps one small file per session in the plugin's data folder (or the system temp folder) with a short checksum of each error it already hinted. The file holds no error text. Files older than 7 days are deleted.
 
 ## Install
 
